@@ -1,0 +1,35 @@
+# Secrets & Environment
+.env
+.env.local
+.env.production
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Databases & Backups (keep local snapshots out of Git)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.dump
+
+# Private Learner Uploads (never commit PII documents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node / Future Vite Frontend
+node_modules/
+frontend/dist.bak/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
